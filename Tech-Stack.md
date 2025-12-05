@@ -440,34 +440,6 @@ poznote/
 
 ---
 
-## Comparison with Alternatives
-
-### vs. Notion/Evernote
-- ✅ Self-hosted (full control)
-- ✅ Offline-first
-- ✅ No subscription
-- ❌ Fewer integrations
-- ❌ Less collaborative features
-
-### vs. Obsidian
-- ✅ Web-based (any device)
-- ✅ Simpler setup
-- ✅ Built-in sync (if self-hosted)
-- ❌ Fewer plugins
-- ❌ Less Markdown-centric
-
-### vs. Joplin
-- ✅ Lighter weight
-- ✅ Simpler architecture
-- ✅ Built-in web UI
-- ❌ Fewer sync options
-- ❌ Less mobile support
-
-**Poznote's Niche:**
-Simple, lightweight, self-hosted note-taking with a focus on portability and ease of use.
-
----
-
 ## Related Guides
 
 - [Installation Guide](Installation-Guide)
